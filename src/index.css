@@ -1,0 +1,35 @@
+:root {
+  --text: #d7e2ff;
+  --bg: #06101d;
+  --border: #14304d;
+  --shadow: rgba(0, 0, 0, 0.24) 0 20px 60px;
+  color: var(--text);
+  background: var(--bg);
+  font-family: Inter, system-ui, sans-serif;
+  font-size: 16px;
+  line-height: 1.6;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html, body, #root {
+  min-height: 100%;
+}
+
+body {
+  margin: 0;
+  background: radial-gradient(circle at top, rgba(97, 175, 255, 0.12), transparent 24%),
+              radial-gradient(circle at 22% 12%, rgba(125, 229, 175, 0.12), transparent 20%),
+              linear-gradient(180deg, #06131e 0%, #081923 100%);
+  color: var(--text);
+}
+
+button, input, textarea {
+  font: inherit;
+}
+
+#root {
+  min-height: 100vh;
+}
